@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberShield AI</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        STAY SAFE | STAY ALERT | STAY SECURE
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <div class="logo">
+            🛡️ CyberShield <span>AI</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/about">About Us</a>
+            <a href="/services">Services</a>
+            <a href="/resources">Resources</a>
+            <a href="/contact">Contact</a>
+        </div>
+
+        <a href="/services" class="nav-button">
+            Start Assistant
+        </a>
+
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="tag">
+                YOUR DIGITAL SAFETY PARTNER
+            </span>
+
+            <h1>
+                Welcome to <span>CyberShield AI</span>
+            </h1>
+
+            <h2>
+                Your Smart Cyber Fraud Detection Assistant
+            </h2>
+
+            <p>
+                Protect yourself from online scams, suspicious messages,
+                fraudulent calls and dangerous links with intelligent
+                cyber safety assistance.
+            </p>
+
+            <a href="/services" class="hero-button">
+                Explore Our Services →
+            </a>
+
+        </div>
+
+        <div class="hero-icon">
+            <div class="shield">🛡️</div>
+
+            <div class="secure-text">
+                YOUR SAFETY MATTERS
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <h2>Stay Safe in the Digital World</h2>
+
+        <p>
+            CyberShield AI helps users identify possible cyber fraud
+            warning signs and understand how to stay protected online.
+        </p>
+
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+
+        <h2>Our Cyber Safety Services</h2>
+
+        <p class="section-subtitle">
+            Choose a service to check suspicious activity.
+        </p>
+
+        <form method="POST" action="/">
+
+            <div class="service-grid">
+
+                <label class="service-card">
+
+                    <input type="radio"
+                    name="category"
+                    value="SMS / Message"
+                    checked>
+
+                    <div class="service-icon">📩</div>
+
+                    <h3>SMS Detection</h3>
+
+                    <p>Check suspicious SMS and messages.</p>
+
+                </label>
+
+                <label class="service-card">
+
+                    <input type="radio"
+                    name="category"
+                    value="Call Scam">
+
+                    <div class="service-icon">📞</div>
+
+                    <h3>Call Scam Detection</h3>
+
+                    <p>Identify suspicious call behaviour.</p>
+
+                </label>
+
+                <label class="service-card">
+
+                    <input type="radio"
+                    name="category"
+                    value="OTP Safety">
+
+                    <div class="service-icon">🔒</div>
+
+                    <h3>OTP Safety</h3>
+
+                    <p>Understand OTP-related fraud risks.</p>
+
+                </label>
+
+                <label class="service-card">
+
+                    <input type="radio"
+                    name="category"
+                    value="Website / Link">
+
+                    <div class="service-icon">🌐</div>
+
+                    <h3>Link Checker</h3>
+
+                    <p>Check suspicious website links.</p>
+
+                </label>
+
+            </div>
+
+            <!-- CHECKER -->
+            <div class="checker">
+
+                <h2>Check Suspicious Activity</h2>
+
+                <p>
+                    Select a service and enter details below.
+                </p>
+
+                <textarea
+                    name="message"
+                    placeholder="Enter a suspicious message, call description, OTP situation or website link..."
+                    required>{{ submitted_message }}</textarea>
+
+                <button type="submit">
+                    Check Now →
+                </button>
+
+                {% if result %}
+
+                <div class="result">
+
+                    <h3>{{ risk }}</h3>
+
+                    <p>{{ result }}</p>
+
+                    <p class="safety-note">
+                        Stay alert. Never share your OTP,
+                        PIN or banking password.
+                    </p>
+
+                </div>
+
+                {% endif %}
+
+            </div>
+
+        </form>
+
+    </section>
+
+    <!-- RESOURCES SECTION -->
+    <section class="resources" id="resources">
+
+        <h2>Cyber Safety Tips</h2>
+
+        <div class="resource-grid">
+
+            <div class="resource-card">
+                <h3>🔐 Protect Your OTP</h3>
+                <p>
+                    Never share your OTP, PIN or banking password
+                    with anyone.
+                </p>
+            </div>
+
+            <div class="resource-card">
+                <h3>🌐 Check Links</h3>
+                <p>
+                    Avoid clicking unknown or suspicious website links.
+                </p>
+            </div>
+
+            <div class="resource-card">
+                <h3>📱 Avoid Unknown Calls</h3>
+                <p>
+                    Be careful when receiving unexpected calls
+                    asking for personal information.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <footer id="contact">
+
+        <h2>🛡️ CyberShield AI</h2>
+
+        <p>Your Digital Safety Partner</p>
+
+        <p>Stay alert. Stay protected.</p>
+
+        <p class="copyright">
+            © 2026 CyberShield AI. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
