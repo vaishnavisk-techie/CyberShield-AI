@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Safety Resources - CyberShield AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="inner-page">
+
+    <div class="top-bar">
+        STAY SAFE | STAY ALERT | STAY SECURE
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">🛡️ CyberShield <span>AI</span></div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/about">About Us</a>
+            <a href="/services">Services</a>
+            <a href="/resources">Resources</a>
+            <a href="/contact">Contact</a>
+        </div>
+
+        <a href="/services" class="nav-button">Start Assistant</a>
+    </nav>
+
+    <section class="resources">
+
+        <h1>Cyber Safety Resources</h1>
+
+        <p class="section-subtitle">
+            Learn simple ways to protect yourself
+            from online fraud and cyber threats.
+        </p>
+
+        <div class="resource-grid">
+
+            <div class="resource-card">
+                <h3>🔐 OTP Safety</h3>
+                <p>
+                    Never share your OTP, PIN or banking
+                    password with anyone.
+                </p>
+            </div>
+
+            <div class="resource-card">
+                <h3>🌐 Safe Browsing</h3>
+                <p>
+                    Avoid clicking unknown links and always
+                    check website addresses carefully.
+                </p>
+            </div>
+
+            <div class="resource-card">
+                <h3>📱 Message Safety</h3>
+                <p>
+                    Be careful with unexpected messages
+                    offering prizes or asking for money.
+                </p>
+            </div>
+
+            <div class="resource-card">
+                <h3>📞 Call Safety</h3>
+                <p>
+                    Do not share personal or financial
+                    information with unknown callers.
+                </p>
+            </div>
+
+            <div class="resource-card">
+                <h3>🔑 Strong Passwords</h3>
+                <p>
+                    Use strong, unique passwords and
+                    enable two-factor authentication.
+                </p>
+            </div>
+
+            <div class="resource-card">
+                <h3>🚨 Report Cyber Fraud</h3>
+                <p>
+                    In India, report cyber financial fraud
+                    through the official helpline 1930
+                    or cybercrime.gov.in.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="checker">
+            <h2>Stay Alert. Stay Protected.</h2>
+            <p>
+                Cyber awareness is your first step
+                towards digital safety.
+            </p>
+        </div>
+
+    </section>
+
+    <footer>
+        <h2>🛡️ CyberShield AI</h2>
+        <p>Your Digital Safety Partner</p>
+        <p>Stay alert. Stay protected.</p>
+        <p>© 2026 CyberShield AI. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
