@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - CyberShield AI</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="inner-page">
+
+    <div class="top-bar">
+        STAY SAFE | STAY ALERT | STAY SECURE
+    </div>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🛡️ CyberShield <span>AI</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/about">About Us</a>
+            <a href="/services">Services</a>
+            <a href="/resources">Resources</a>
+            <a href="/contact">Contact</a>
+        </div>
+
+        <a href="/services" class="nav-button">
+            Start Assistant
+        </a>
+
+    </nav>
+
+    <section class="about">
+
+        <h1>Contact Us</h1>
+
+        <p>
+            Have questions or suggestions about CyberShield AI?
+            We would love to hear from you.
+        </p>
+
+        <div class="resource-grid">
+
+            <div class="resource-card">
+                <h3>🛡️ About Our Project</h3>
+                <p>
+                    CyberShield AI is designed to spread
+                    cyber awareness and help users identify
+                    possible online fraud.
+                </p>
+            </div>
+
+            <div class="resource-card">
+                <h3>💡 Suggestions</h3>
+                <p>
+                    Your feedback and suggestions can help
+                    us improve our project.
+                </p>
+            </div>
+
+            <div class="resource-card">
+                <h3>🔒 Cyber Safety</h3>
+                <p>
+                    Stay alert and protect your personal
+                    information while using the internet.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="checker">
+
+            <h2>Send Your Feedback</h2>
+
+            <p>
+                Share your thoughts about our project.
+            </p>
+
+            <form onsubmit="alert('Thank you for your feedback!'); return false;">
+
+                <input
+                    type="text"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <textarea
+                    placeholder="Write your feedback here..."
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Submit Feedback →
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <h2>🛡️ CyberShield AI</h2>
+
+        <p>Your Digital Safety Partner</p>
+
+        <p>Stay alert. Stay protected.</p>
+
+        <p>© 2026 CyberShield AI. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
